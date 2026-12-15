@@ -1,4 +1,4 @@
-<!-- Копия. Источник: agent-rules/tree/minecraft/mods/tamed phantoms/tamedphantoms-colors-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
+<!-- Копия. Источник: agent-rules/profiles/nergan/tree/minecraft/mods/tamed phantoms/tamedphantoms-colors-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
 # Tamed Phantoms Colors — инструкции для AI-агентов
 
 Аддон Minecraft 1.21.1 и 26.3 для NeoForge и Fabric к `tamedphantoms-mod`: краситель, светящиеся чернила и кисть по прирученному фантому. Общие правила — `../../AGENTS.md`. Раскладка как у родителя: общий код в `src/main`, NeoForge в `src/neoforge`, Fabric в проекте `fabric/`. Сборка 26.3 — отдельный проект `versions/26.3`.
@@ -36,6 +36,6 @@
 
 ## Craft Anything
 
-См. `agent-rules/skills/craft-anything/SKILL.md`.
+См. `agent-rules/profiles/nergan/skills/craft-anything/SKILL.md`.
 
 Аддон окраски. Родитель — исходник `tamedphantoms-mod`, его jar не вскрывать. Совпадение версии с родителем проверяют по релизу, не осмотром. Deep выключен. Краситель и кисть остаются в этом исходнике на 1.21.1 и 26.3, Fabric и NeoForge.
