@@ -96,13 +96,14 @@ dependencies {
 
 tasks.processResources {
     val version = project.version.toString()
+    val tamedPhantomsMin = parentProp("tamedphantoms_version_range").removePrefix("[").substringBefore(",")
     inputs.property("version", version)
-    inputs.property("tamedphantoms_version", tamedPhantomsVersion)
+    inputs.property("tamedphantoms_min", tamedPhantomsMin)
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     filesMatching("fabric.mod.json") {
         filter { line ->
             line.replace("\${version}", version)
-                .replace("\${tamedphantoms_version}", tamedPhantomsVersion)
+                .replace("\${tamedphantoms_min}", tamedPhantomsMin)
         }
     }
 }
